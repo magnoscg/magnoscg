@@ -13,6 +13,7 @@ const PROJECT_IMAGE_FILES = Object.freeze([
   'chollogas.png',
   'hilo.png',
   'mulligan.png',
+  'swiftui-blocks.webp',
   'ios-architecture.png',
   'anvil.png',
   'agent-build.gif',
@@ -64,6 +65,23 @@ test('the current profile satisfies its public-proof invariants', async () => {
     height: 352,
     sha256: '695880e8efc5d94b057a83e755232168d16ddf02e4a4b310bf10aa8c167b1bf7',
   });
+});
+
+test('an untouched copy of the profile is valid, so each negative test starts from a clean base', async (t) => {
+  const fixture = await makeFixture(t);
+  const result = await validateProfile(fixture);
+
+  assert.deepEqual(result.errors, []);
+});
+
+test('the SwiftUI Blocks links cannot be dropped', async (t) => {
+  const fixture = await makeFixture(t);
+  const readmePath = join(fixture, 'README.md');
+  const markdown = await readFile(readmePath, 'utf8');
+  await writeFile(readmePath, markdown.replace('(https://github.com/magnoscg/swiftui-blocks/issues)', '(https://example.com)'));
+  const result = await validateProfile(fixture);
+
+  assert(result.errors.some((error) => error.includes('https://github.com/magnoscg/swiftui-blocks/issues')));
 });
 
 test('externally hosted images are rejected', async (t) => {
