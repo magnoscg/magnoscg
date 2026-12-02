@@ -109,7 +109,7 @@ test('a fourth image is rejected', async (t) => {
   await writeFile(readmePath, `${markdown}\n![Extra](assets/profile-banner.png)\n`);
   const result = await validateProfile(fixture);
 
-  assert(result.errors.some((error) => error.includes('exactly nine local images')));
+  assert(result.errors.some((error) => error.includes('exactly ten local images')));
 });
 
 test('the calendar cannot be swapped for another local file', async (t) => {

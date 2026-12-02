@@ -1,6 +1,6 @@
 # Asset provenance
 
-This repository uses nine local images: the banner, two drawings and one image per project. Their origin and transformation are recorded here
+This repository uses ten local images: the banner, two drawings and one image per project. Their origin and transformation are recorded here
 so the public profile can be reviewed without relying on an undocumented binary.
 
 ## `assets/profile-banner.png`
@@ -107,6 +107,13 @@ One image per project sits at the top of its entry in the README, so a reader se
 - Source: `docs/images/anvil-init.png` from `magnoscg/anvil`, a capture of the real terminal interface documented in that repository.
 - Transformation: placed on a tinted background with rounded corners and scaled up, at 1200x750. Screen contents are not altered.
 - Distributed SHA-256: `a20f1b040f10f9cdd989995dc9e9c8e56e1875a0daa198a932a749e53ee2ee0a`.
+
+### `assets/projects/swiftui-blocks.webp`
+
+- Asset: `assets/projects/swiftui-blocks.webp`.
+- Source: the LinkedIn launch film of SwiftUI Blocks, rendered on 2026-12-02 with HyperFrames from screen recordings of the catalog's own components in the iOS Simulator.
+- Transformation: seconds 12.0 to 18.5 of the film, cropped to the central 1080x560 band, reduced to 720x373 at 15 frames per second and encoded as a lossy animated WebP. Content is not altered.
+- Distributed SHA-256: `2a6bd3713a4adf6430d2b3f08a1489a4060a9be9617870ec2e7431a90f0b99f5`.
 
 ### `assets/projects/agent-build.gif`
 
