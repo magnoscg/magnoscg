@@ -13,6 +13,7 @@ const PROJECT_IMAGE_FILES = Object.freeze([
   'chollogas.png',
   'hilo.png',
   'mulligan.png',
+  'swiftui-blocks.webp',
   'ios-architecture.png',
   'anvil.png',
   'agent-build.gif',
@@ -66,6 +67,23 @@ test('the current profile satisfies its public-proof invariants', async () => {
   });
 });
 
+test('an untouched copy of the profile is valid, so each negative test starts from a clean base', async (t) => {
+  const fixture = await makeFixture(t);
+  const result = await validateProfile(fixture);
+
+  assert.deepEqual(result.errors, []);
+});
+
+test('the SwiftUI Blocks links cannot be dropped', async (t) => {
+  const fixture = await makeFixture(t);
+  const readmePath = join(fixture, 'README.md');
+  const markdown = await readFile(readmePath, 'utf8');
+  await writeFile(readmePath, markdown.replace('(https://github.com/magnoscg/swiftui-blocks/issues)', '(https://example.com)'));
+  const result = await validateProfile(fixture);
+
+  assert(result.errors.some((error) => error.includes('https://github.com/magnoscg/swiftui-blocks/issues')));
+});
+
 test('externally hosted images are rejected', async (t) => {
   const fixture = await makeFixture(t);
   const readmePath = join(fixture, 'README.md');
@@ -109,7 +127,7 @@ test('a fourth image is rejected', async (t) => {
   await writeFile(readmePath, `${markdown}\n![Extra](assets/profile-banner.png)\n`);
   const result = await validateProfile(fixture);
 
-  assert(result.errors.some((error) => error.includes('exactly nine local images')));
+  assert(result.errors.some((error) => error.includes('exactly ten local images')));
 });
 
 test('the calendar cannot be swapped for another local file', async (t) => {

@@ -86,6 +86,27 @@ the device. English and Spanish, with more than 2,500 Swift Testing tests.
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+
+### SwiftUI Blocks
+
+🧩 Swift 6, SwiftUI · iOS 18 to 27 · MIT
+
+[![SwiftUI Blocks: a burst of component screens, then rows of component previews and the count of 429 SwiftUI components](assets/projects/swiftui-blocks.webp)](https://swiftuiblocks.dev)
+
+429 free SwiftUI components, animations and transitions. Each one is a file to
+copy, or two when a Metal shader draws it, and a skill lets a coding agent find
+and add the right one from a sentence: `npx skills add magnoscg/swiftui-blocks-skill`.
+It is built to grow with the community, so pull requests and component requests
+are welcome.
+
+[Catalog](https://swiftuiblocks.dev) ·
+[Code](https://github.com/magnoscg/swiftui-blocks) ·
+[Contribute](https://github.com/magnoscg/swiftui-blocks/issues)
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### iOS Architecture Reference
