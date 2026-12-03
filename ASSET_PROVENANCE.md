@@ -111,9 +111,9 @@ One image per project sits at the top of its entry in the README, so a reader se
 ### `assets/projects/swiftui-blocks.webp`
 
 - Asset: `assets/projects/swiftui-blocks.webp`.
-- Source: the LinkedIn launch film of SwiftUI Blocks, rendered on 2026-12-02 with HyperFrames from screen recordings of the catalog's own components in the iOS Simulator.
-- Transformation: seconds 12.0 to 18.5 of the film, cropped to the central 1080x560 band, reduced to 720x373 at 15 frames per second and encoded as a lossy animated WebP. Content is not altered.
-- Distributed SHA-256: `2a6bd3713a4adf6430d2b3f08a1489a4060a9be9617870ec2e7431a90f0b99f5`.
+- Source: the 16:9 edition of the SwiftUI Blocks launch film, rendered on 2026-12-03 with HyperFrames from screen recordings of the catalog's own components in the iOS Simulator. It replaces a crop of the vertical film used until then.
+- Transformation: the whole 28-second film without its install command on the closing card, reduced to 800x450 at 15 frames per second, with a 0.4-second crossfade into the first frame so the loop has no jump, encoded as a lossy animated WebP. Content is not altered.
+- Distributed SHA-256: `bd84b798176eddb8edf44f40c57a45cd092228d4dae762f2f97ee65924a6cee1`.
 
 ### `assets/projects/agent-build.gif`
 
