@@ -92,7 +92,7 @@ the device. English and Spanish, with more than 2,500 Swift Testing tests.
 
 🧩 Swift 6, SwiftUI · iOS 18 to 27 · MIT
 
-[![SwiftUI Blocks: a burst of component screens, then rows of component previews and the count of 429 SwiftUI components](assets/projects/swiftui-blocks.webp)](https://swiftuiblocks.dev)
+[![SwiftUI Blocks: Ask for it, your agent adds it. A sentence to a coding agent becomes a component on an iPhone, four times, then a quick run of more components, a wall of previews, the count of 429 SwiftUI components and the address swiftuiblocks.dev](assets/projects/swiftui-blocks.webp)](https://swiftuiblocks.dev)
 
 429 free SwiftUI components, animations and transitions. Each one is a file to
 copy, or two when a Metal shader draws it, and a skill lets a coding agent find
